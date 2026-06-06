@@ -5,7 +5,6 @@ ListaPersonas = []
 MostrarMenu = True
 
 
-
 while MostrarMenu == True:
 
     print("1) Agregar persona")
@@ -42,3 +41,5 @@ while MostrarMenu == True:
         MostrarMenu == False
     else:
         print("Ingrese una opcion valida")
+
+#ahora cambio
